@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>dTAD Molecular Dynamics Simulations</title>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    max-width: 900px;
+    margin: auto;
+    padding: 25px;
+    color: #222;
+    background: #fafafa;
+}
+h1 { color: #174A7E; }
+video {
+    width: 100%;
+    border-radius: 8px;
+    background: black;
+}
+hr { margin: 30px 0; }
+</style>
+</head>
+<body>
+
+<h1>Preliminary Molecular Dynamics Simulations</h1>
+
+<p>Distance-Based Thread Analytical Devices (dTADs)</p>
+<p>Sonkusale Lab | Tufts University</p>
+
+<hr>
+
+<h2>Iron Gluconate</h2>
+<p>C0 vs. C4 substrate comparison</p>
+
+<video controls playsinline preload="metadata">
+<source src="Fe_Gluconate_C0_vs_C4_clean.mp4" type="video/mp4">
+</video>
+
+<hr>
+
+<h2>3,3',5,5'-Tetramethylbenzidine (TMB)</h2>
+<p>C0 vs. C4 substrate comparison</p>
+
+<video controls playsinline preload="metadata">
+<source src="TMB_C0_vs_C4_clean.mp4" type="video/mp4">
+</video>
+
+<hr>
+
+<p><i>Preliminary research. Computational analysis is ongoing.</i></p>
+
+</body>
+</html>
